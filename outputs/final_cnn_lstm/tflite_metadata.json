@@ -1,0 +1,59 @@
+{
+    "model": "cnn_lstm",
+    "quantization": "full_integer_int8",
+    "model_file": "final_cnn_lstm_int8.tflite",
+    "model_size_bytes": 45888,
+    "model_size_kb": 44.8125,
+    "input": {
+        "shape": [
+            1,
+            100,
+            6
+        ],
+        "dtype": "<class 'numpy.int8'>",
+        "scale": 0.0864262580871582,
+        "zero_point": 13
+    },
+    "output": {
+        "shape": [
+            1,
+            1
+        ],
+        "dtype": "<class 'numpy.int8'>",
+        "scale": 0.00390625,
+        "zero_point": -128
+    },
+    "operators": [
+        "ADD",
+        "CONV_2D",
+        "DELEGATE",
+        "FULLY_CONNECTED",
+        "LOGISTIC",
+        "MAX_POOL_2D",
+        "MUL",
+        "RESHAPE",
+        "STRIDED_SLICE",
+        "UNIDIRECTIONAL_SEQUENCE_LSTM"
+    ],
+    "total_operator_nodes": 20,
+    "unique_operators": 10,
+    "representative_windows": 2009,
+    "validation": {
+        "windows": 2009,
+        "prediction_mismatch": 0,
+        "mean_absolute_error": 0.0028179637156426907,
+        "maximum_absolute_error": 0.24502849578857422
+    },
+    "scaler_file": "scaler.json",
+    "features": [
+        "Accel_X_g",
+        "Accel_Y_g",
+        "Accel_Z_g",
+        "Gyro_X_dps",
+        "Gyro_Y_dps",
+        "Gyro_Z_dps"
+    ],
+    "window_size": 100,
+    "stride": 50,
+    "sampling_frequency_hz": 50
+}

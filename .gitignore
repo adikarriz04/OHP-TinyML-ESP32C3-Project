@@ -1,0 +1,10 @@
+﻿firmware/secrets.h
+*.csv
+*.bin
+*.elf
+.pio/
+build/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

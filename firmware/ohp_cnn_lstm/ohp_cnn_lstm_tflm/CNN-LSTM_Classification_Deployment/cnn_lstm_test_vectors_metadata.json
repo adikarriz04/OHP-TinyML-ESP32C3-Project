@@ -1,0 +1,100 @@
+{
+    "model": "C:\\Users\\ADIKARIZ\\Downloads\\OHP_TinyML_ESP32C3_Project\\outputs\\final_cnn_lstm\\final_cnn_lstm_int8.tflite",
+    "model_bytes": 45888,
+    "interpreter": "TensorFlow Lite BUILTIN_REF",
+    "tensorflow_version": "2.15.1",
+    "input_shape": [
+        1,
+        100,
+        6
+    ],
+    "output_shape": [
+        1,
+        1
+    ],
+    "input_scale": 0.0864262580871582,
+    "input_zero_point": 13,
+    "output_scale": 0.00390625,
+    "output_zero_point": -128,
+    "feature_order": [
+        "Accel_X_g",
+        "Accel_Y_g",
+        "Accel_Z_g",
+        "Gyro_X_dps",
+        "Gyro_Y_dps",
+        "Gyro_Z_dps"
+    ],
+    "window_size": 100,
+    "feature_count": 6,
+    "window_indices": [
+        0,
+        500,
+        1000,
+        1243,
+        1368,
+        1500,
+        2008
+    ],
+    "labels": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+    ],
+    "input_checksums": [
+        11960,
+        8725,
+        14899,
+        11417,
+        9419,
+        6936,
+        31654
+    ],
+    "expected_raw_outputs": [
+        -128,
+        -128,
+        89,
+        -49,
+        -98,
+        73,
+        127
+    ],
+    "expected_probabilities": [
+        0.0,
+        0.0,
+        0.84765625,
+        0.30859375,
+        0.1171875,
+        0.78515625,
+        0.99609375
+    ],
+    "expected_predictions": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+    ],
+    "threshold": 0.5,
+    "scaler_mean": [
+        -0.1331564486026764,
+        -0.796271026134491,
+        0.16203729808330536,
+        -1.9215857982635498,
+        -1.4768154621124268,
+        -1.5373573303222656
+    ],
+    "scaler_std": [
+        0.3789050579071045,
+        0.4452964961528778,
+        0.22302384674549103,
+        25.560869216918945,
+        33.707889556884766,
+        42.91109085083008
+    ]
+}

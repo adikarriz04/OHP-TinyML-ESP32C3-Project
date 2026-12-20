@@ -1,0 +1,46 @@
+{
+    "model": "cnn_lstm",
+    "architecture": {
+        "conv1_filters": 32,
+        "conv1_kernel": 5,
+        "conv2_filters": 64,
+        "conv2_kernel": 3,
+        "lstm_units": 48,
+        "dense_units": 64,
+        "dropout": 0.3,
+        "output_units": 1,
+        "output_activation": "sigmoid"
+    },
+    "recordings": 100,
+    "windows": 2009,
+    "input_shape": [
+        100,
+        6
+    ],
+    "features": [
+        "Accel_X_g",
+        "Accel_Y_g",
+        "Accel_Z_g",
+        "Gyro_X_dps",
+        "Gyro_Y_dps",
+        "Gyro_Z_dps"
+    ],
+    "sampling_frequency_hz": 50,
+    "window_size": 100,
+    "stride": 50,
+    "epochs": 20,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "optimizer": "Adam",
+    "loss": "binary_crossentropy",
+    "normalization": "z-score",
+    "class_weights": {
+        "0": 0.8336099585062241,
+        "1": 1.2493781094527363
+    },
+    "seed": 42,
+    "excluded_recordings": [
+        "Person02/CORRECT/REC0122",
+        "Person02/INCORRECT/REC0036"
+    ]
+}
